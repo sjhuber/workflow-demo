@@ -25,6 +25,7 @@ source("config.R")
 ## Add each new script to its stage. Paths are relative to the repo root.
 STAGES <- list(
   analysis = c(
+    "code/02_analysis/01_cars_regression.R"
   )
 )
 
