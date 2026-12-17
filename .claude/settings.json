@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./**/.env)",
+      "Edit(./.env)",
+      "Read(~/.pgpass)",
+      "Read(~/.Renviron)",
+      "Read(./.Renviron)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Bash(cat .env)",
+      "Bash(cat ~/.pgpass)",
+      "Bash(cat ~/.Renviron)",
+      "Bash(git push origin main)",
+      "Bash(gh pr merge:*)"
+    ]
+  }
+}

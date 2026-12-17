@@ -1,0 +1,49 @@
+# Local configuration and credentials: never commit
+.env
+.Renviron
+.pgpass
+*.pem
+*credentials*
+
+# Data never lives in the repo (it lives in DATA_DIR)
+*.csv
+*.parquet
+*.rds
+*.RDS
+*.dta
+*.sas7bdat
+*.xlsx
+*.xls
+*.feather
+*.fst
+data/
+build/
+processed/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+*_cache/
+*_files/
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code: per-user settings
+.claude/settings.local.json

@@ -1,0 +1,38 @@
+name: Regression analysis task
+description: Run an analysis. Deliverable is tables, a short interpretation and actionables.
+title: "[Analysis] "
+labels: ["analysis"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Assign the **executor** and the **reviewer** as assignees. Reference this issue in every commit (`#<number>`). Post tables here with `post_etable_github()`.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are we trying to learn? What would change our minds?
+    validations:
+      required: true
+  - type: textarea
+    id: specification
+    attributes:
+      label: Specification
+      description: Outcome, treatment, controls, fixed effects, clustering, sample.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      value: |
+        - [ ] Tables (posted as issue comments; final versions written to output/tables/)
+        - [ ] Short interpretation (economic magnitude, not only significance)
+        - [ ] Actionables: what to do next
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: Reviewer
+      placeholder: "@username"
